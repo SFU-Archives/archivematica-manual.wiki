@@ -1,12 +1,12 @@
 Archivematica **processing configurations** set default values for **decision point** fields and how many are exposed to the archivist, requiring manual intervention (selection of an option). The Archives has three main types of processing configs:
-1. [[The Default configuration|02. Default Processing Config]] - used as default when user clicks the `Start transfer` button rather than selecting a specific config.
-1. [[Standardized configurations|03. Standardized Processing Configuration]](standardized-configs.md) - 12 configs that cover various common ingest scenarios.
-1. [[Customized configurations|04. Customized Processing Configurations]] - one-off configs for specific projects.
+1. [[The Default configuration|Default Processing Configuration]] - used as default when user clicks the `Start transfer` button rather than selecting a specific config.
+1. [[Standardized configurations|Standardized Processing Configurations]](standardized-configs.md) - 12 configs that cover various common ingest scenarios.
+1. [[Customized configurations|Customized Processing Configurations]] - one-off configs created for specific projects.
 
 For more detail, see Archivematica's own [documentation describing processing configuration fields and their options](https://www.archivematica.org/en/docs/archivematica-1.14/user-manual/administer/dashboard-admin/#dashboard-processing).
 
 ## Comparison
-The table below lists the Archives' processing configs, with links to the settings of each. A comparison table showing settings can also be [downloaded as a spreadsheet here](../downloads/processing-configs-compared.xlsx).
+The table below lists the Archives' processing configs, with links to the settings of each. A comparison table showing settings can also be [[downloaded as a spreadsheet here|https://github.com/SFU-Archives/archivematica-manual/blob/main/downloads/processing-configs-compared.xlsx]].
 
 | Config | Description |
 |:---	   |:---         |

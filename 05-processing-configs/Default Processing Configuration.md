@@ -29,4 +29,4 @@ The Archives' default processing config exposes 10 decision points that require 
 | Store DIP 	| None 	|
 | Store DIP location: 	| None 	|
 
-Last updated: Jul 23, 2023
+<span style="font-size:xx-small">Jul 23, 2023</span>
