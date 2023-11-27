@@ -1,4 +1,3 @@
-# Processing Configurations
 Archivematica **processing configurations** set default values for **decision point** fields and how many are exposed to the archivist, requiring manual intervention (selection of an option). The Archives has three main types of processing configs:
 1. [The Default configuration](default-config.md) - used as default when user clicks the `Start transfer` button rather than selecting a specific config.
 1. [Standardized configurations](standardized-configs.md) - 12 configs that cover various common ingest scenarios.
