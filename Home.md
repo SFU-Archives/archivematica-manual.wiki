@@ -2,7 +2,7 @@ Archivematica Manual
 
 # SFU Archives Archivematica Manual
 SFU Archives uses [Archivematica](https://www.archivematica.org/en/) at its main platform for digital preservation. This site provides system documentation and guidelines for use. It is a work in progress; many of the sections listed below are place-holders for text to be added as it is prepared.
-- [Recent changes and additions](recent-changes-additions.md)
+- [[Recent changes and additions]]
 
 ### Archivematica Environment
 - Architecture
@@ -23,18 +23,18 @@ SFU Archives uses [Archivematica](https://www.archivematica.org/en/) at its main
 - Upload to Staging Server
 
 ### Ingest Guidelines
-- [Overview](ingest-guidelines/overivew.md)
-- [Start a Transfer](ingest-guidelines/start-transfer.md)
-- [Decision Points](ingest-guidelines/decision-points.md)
-- [Update AIS Database](ingest-guidelines/update-ais.md)
-- [Errors](ingest-guidelines/errors.md)
+- [[Ingest Guidelines: Overview]]
+- [[Start a Transfer]]
+- [[Decision Points]]
+- [[[Update AIS Database]]
+- [[Errors]]
 
 ### Processing Configurations
 - [[Processing Configurations Overview]]
-- [Default Processing Configuration](processing-configs/default-config.md)
-- [Standardize Processing Configurations](processing-configurations/standardized-configs.md)
-- [Custom Processing Configurations](processing-configurations/customized-configs.md)
-- [Decision Tree](downloads/decision-tree-processing-configs.png)
+- [[Default Processing Configuration]]
+- [[Standardized Processing Configurations]]
+- [[Custom Processing Configurations]]
+- [[Decision Tree]]
 
 ### AIP Management
 - Register AIPs (AIS)
@@ -51,4 +51,4 @@ SFU Archives uses [Archivematica](https://www.archivematica.org/en/) at its main
 ### Backup and Recovery
 - Backup
 
-###### Last updated: Jul 23, 2023
+Last updated: Jul 23, 2023
