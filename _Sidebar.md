@@ -1,7 +1,9 @@
-[[Home]]
+## Table of contents
+
+## [[Home]]
 
 <details>
-  <summary>Archivematica Environment</summary>
+  <summary>### Archivematica Environment</summary>
 </details>
 
 <details>
