@@ -23,7 +23,7 @@ SFU Archives uses [Archivematica](https://www.archivematica.org/en/) at its main
 - Upload to Staging Server
 
 ### Ingest Guidelines
-- [Overview](ingest-guidelines/Processing Configurations Overview.md)
+- [Overview](ingest-guidelines/processing-configurations-overview.md)
 - [Start a Transfer](ingest-guidelines/start-transfer.md)
 - [Decision Points](ingest-guidelines/decision-points.md)
 - [Update AIS Database](ingest-guidelines/update-ais.md)
