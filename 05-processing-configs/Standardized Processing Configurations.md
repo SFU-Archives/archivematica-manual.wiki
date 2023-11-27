@@ -1,9 +1,5 @@
-
-<img align="right" width="350" src="https://github.com/SFU-Archives/archivematica-manual/blob/main/downloads/decision-tree-processing-configs.png">
-
 The Archives has created a set of 12 **processing configurations** to automate ingest by specifying in advance the values for **all** decision point fields for a given transfer. Because not all transfers can be handled in the same way, different configs to cover different ingest scenarios.
-
-Click the **Decision tree** image to view the factors determining which config to use in any given situation.
+- View the [[Decision tree|https://github.com/SFU-Archives/archivematica-manual/blob/main/downloads/decision-tree-processing-configs.png]] for the factors determining which config to use in any given situation.
 
 ## Archivematica backlog
 This config sends transfer packages to the Archivematica **Backlog** tab.
@@ -59,5 +55,5 @@ Restricted / pending review materials:
 - [[prc_encr_dipMNL_atm|Processing Config: prc-encr-dipmnl-atm]] - redacted DIP created manually, sent to AtoM
 
 ```
-Last updated: Jul 21, 2023
+Last updated: Nov 27, 2023
 ```
