@@ -23,4 +23,4 @@ The table below lists the Archives' processing configs, with links to the settin
 | [[prc_encr_dipMNL_str|Processing config: prc-encr-dipmnl-str]] | Encrypted storage, DIP (redacted) created manually outside Archivematica, do not send DIP to AtoM |
 | [[prc_encr_dipAM_str|Processing config: prc-encr-dipmnl-str]] | Encrypted storage, normalize for access, do not send DIP to AtoM |
 
-###### Last updated: Jul 21, 2023
+<span style="font-size:xx-small>Last updated: Jul 21, 2023</span>
