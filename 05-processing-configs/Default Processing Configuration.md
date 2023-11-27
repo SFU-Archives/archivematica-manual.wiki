@@ -1,4 +1,4 @@
-The Archives' default processing config exposes 10 decision points that require the archivist's intervention; see [Decision Points](../ingest-guidelines/decisions-points.md) for a description of options.
+The Archives' default processing config exposes 10 decision points that require the archivist's intervention; see [[Decision Points]] for a description of options.
 
 | Microservice | Setting |
 |:---	         |:---     |
@@ -29,4 +29,6 @@ The Archives' default processing config exposes 10 decision points that require 
 | Store DIP 	| None 	|
 | Store DIP location: 	| None 	|
 
-<span style="font-size:xx-small">Jul 23, 2023</span>
+```
+Jul 23, 2023
+```
