@@ -16,9 +16,10 @@
 
 <details>
   <summary><b>Processing Configurations</b></summary>
-  
+
 - [[Overview|Processing Configurations: Overview]]
 - [[Default Processing Config|Default Processing Configuration]]
+- [[Standardized Processing Configs|Standardized Processing Configurations]
 - [[Customized Processing Configs|Customized Processing Configurations]]
 - [[Decision Tree (download)|https://github.com/SFU-Archives/archivematica-manual/blob/main/downloads/decision-tree-processing-configs.png]]
 
