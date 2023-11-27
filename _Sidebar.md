@@ -3,11 +3,11 @@
 ## [[Home]]
 
 <details>
-  <summary><span style="font-size:4em">Archivematica Environment</span></summary>
+  <summary>[[Archivematica Environment]]</summary>
 </details>
 
 <details>
-  <summary><b>Ingest Scenarios</b></summary>
+  <summary>[[Ingest Scenarios]]</summary>
 </details>
 
 <details>
