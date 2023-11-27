@@ -30,11 +30,11 @@ SFU Archives uses [Archivematica](https://www.archivematica.org/en/) at its main
 - [[Errors]]
 
 ### Processing Configurations
-- [[Processing Configurations Overview]]
+- [[Processing Configurations: Overview]]
 - [[Default Processing Configuration]]
 - [[Standardized Processing Configurations]]
-- [[Custom Processing Configurations]]
-- [[Decision Tree]]
+- [[Customized Processing Configurations]]
+- [[Decision Tree|https://github.com/SFU-Archives/archivematica-manual/blob/main/downloads/decision-tree-processing-configs.png]]
 
 ### AIP Management
 - Register AIPs (AIS)
