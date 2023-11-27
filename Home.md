@@ -30,7 +30,7 @@ SFU Archives uses [Archivematica](https://www.archivematica.org/en/) at its main
 - [Errors](ingest-guidelines/errors.md)
 
 ### Processing Configurations
-- [Overview](processing-configs/processing-configurations-overview.md)
+- [[Processing Configurations Overview]]
 - [Default Processing Configuration](processing-configs/default-config.md)
 - [Standardize Processing Configurations](processing-configurations/standardized-configs.md)
 - [Custom Processing Configurations](processing-configurations/customized-configs.md)
