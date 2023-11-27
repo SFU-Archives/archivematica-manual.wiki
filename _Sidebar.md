@@ -1,21 +1,27 @@
 ## Table of contents
 
-## [[Home]]
+[[Home]]
 
 <details>
-  <summary><h2>Archivematica Environment</h2></summary>
+  <summary><b>Archivematica Environment</b></summary>
 </details>
 
 <details>
-  <summary><h3>Ingest Scenarios</h3></summary>
+  <summary><b>Ingest Scenarios</b></summary>
 </details>
 
 <details>
-  <summary>Pre-Ingest Actions</summary>
+  <summary><b>Pre-Ingest Actions</b></summary>
 </details>
 
 <details>
-  <summary>Processing Configurations</summary>
+  <summary><b>Processing Configurations</b></summary>
+  [[Overview|Processing Configurations: Overview]]
+
+  [[Default Processing Config|Default Processing Configuration]]
+
+  [[Customized Processing Configs|Customized Processing Configurations]]
+
 </details>
 
 <details>
