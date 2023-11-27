@@ -6,21 +6,18 @@ Archivematica **processing configurations** set default values for **decision po
 For more detail, see Archivematica's own [documentation describing processing configuration fields and their options](https://www.archivematica.org/en/docs/archivematica-1.14/user-manual/administer/dashboard-admin/#dashboard-processing).
 
 ## Comparison
-The table below lists the Archives' processing configs, with links to the settings of each. A comparison table showing settings can also be [[downloaded as a spreadsheet here|https://github.com/SFU-Archives/archivematica-manual/blob/main/downloads/processing-configs-compared.xlsx]].
+The list below gives the Archives' processing configs, with links to the settings for each. A comparison table showing settings can also be [[downloaded as a spreadsheet here|https://github.com/SFU-Archives/archivematica-manual/blob/main/downloads/processing-configs-compared.xlsx]].
+- [[Default|Default Processing Configuration]]: Default config, exposes 10 decisions point for manual intervention
+- [[backlog_AM|Processing config: backlog-AM]]: Sends transfer to Archivmatica backlog
+- [[bcklg-encr|Processing config: bcklg-encr]]: Full (backlog) AIP, no normalization, send to encrypted storage
+- [[Processing config: prc-opn-nodip]]: Open storage, no DIP normalization or storage
+- [[Processing config: prc-opn-dipmnl-atm]]: Open storage, DIP created manually outside Archivematica, send DIP to AtoM
+- [[Processing config: prc-opn-dipmnl-str.md]]: Open storage, DIP created manually outside Archivematica, do not send DIP to AtoM
+- [[Processing config: prc-opn-dipam-atm]]: Open storage, normalize for access, send DIP to AtoM
+- [[Processing config: prc-opn-dipam-str]]: Open storage, normalize for access, do not send DIP to AtoM
+- [[Processing config: prc-encr-nodip]]: Encrypted storage, no DIP normalization or storage
+- [[Processing config: prc-encr-dipmnl-atm]]: Encrypted storage, DIP (redacted) created manually outside Archivematica, send (redacted) DIP to AtoM
+- [[Processing config: prc-encr-dipmnl-str]]: Encrypted storage, DIP (redacted) created manually outside Archivematica, do not send DIP to AtoM
+- [[Processing config: prc-encr-dipmnl-str]]: Encrypted storage, normalize for access, do not send DIP to AtoM
 
-| Config | Description |
-|:---	   |:---         |
-| [[Default Processing Configuration]] | Default config, exposes 10 decisions point for manual intervention |
-| [[Processing config: backlog-AM]] | Sends transfer to Archivmatica backlog |
-| [[Processing config: bcklg-encr]] | Full (backlog) AIP, no normalization, send to encrypted storage |
-| [[Processing config: prc-opn-nodip]] | Open storage, no DIP normalization or storage |
-| [[Processing config: prc-opn-dipmnl-atm]] | Open storage, DIP created manually outside Archivematica, send DIP to AtoM |
-| [[Processing config: prc-opn-dipmnl-str.md]] | Open storage, DIP created manually outside Archivematica, do not send DIP to AtoM |
-| [[Processing config: prc-opn-dipam-atm]] | Open storage, normalize for access, send DIP to AtoM |
-| [[Processing config: prc-opn-dipam-str]] | Open storage, normalize for access, do not send DIP to AtoM |
-| [[Processing config: prc-encr-nodip]] | Encrypted storage, no DIP normalization or storage |
-| [[Processing config: prc-encr-dipmnl-atm]] | Encrypted storage, DIP (redacted) created manually outside Archivematica, send (redacted) DIP to AtoM |
-| [[Processing config: prc-encr-dipmnl-str]] | Encrypted storage, DIP (redacted) created manually outside Archivematica, do not send DIP to AtoM |
-| [[Processing config: prc-encr-dipmnl-str]] | Encrypted storage, normalize for access, do not send DIP to AtoM |
-
-<span style="font-size:xx-small">Last updated: Jul 21, 2023</span>
+*Last updated: Jul 21, 2023*
