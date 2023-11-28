@@ -1,5 +1,4 @@
-## Archivematica Manual
-## Table of contents
+## Archivematica Manual Table of contents
 
 [[Home]]
 
