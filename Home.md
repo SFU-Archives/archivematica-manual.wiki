@@ -1,4 +1,5 @@
 ### SFU Archives Archivematica Manual
+This site contains documentation and guidelines for use of Archivematica at SFU Archives.
 - [[Recent Changes and Additions]]
 
 ### Archivematica Environment
