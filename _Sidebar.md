@@ -3,15 +3,15 @@
 [[Home]]
 
 <details>
-  <summary><b>Archivematica Environment</b></summary>
+  <summary>Archivematica Environment</summary>
 </details>
 
 <details>
-  <summary><b>Ingest Scenarios</b></summary>
+  <summary>Ingest Scenarios</summary>
 </details>
 
 <details>
-  <summary><b>Pre-Ingest Actions</b></summary>
+  <summary>Pre-Ingest Actions</summary>
 </details>
 
 <details>
