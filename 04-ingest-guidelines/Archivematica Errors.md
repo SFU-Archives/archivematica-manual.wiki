@@ -16,7 +16,7 @@ Where feasible, copy the Archivematica error message into the `Archivematica err
 
 From the AIS, print / save as pdf error reports and file on the fonds **Collection file**.
 
-<img src="https://github.com/SFU-Archives/archivematica-manual/blob/main/images/aip-error-report.png">
+<img style="border:black" src="https://github.com/SFU-Archives/archivematica-manual/blob/main/images/aip-error-report.png">
 
 ```
 Last updated: Jul 24, 2023
