@@ -15,6 +15,17 @@
 </details>
 
 <details>
+  <summary><b>Ingest Guidelines</b></summary>
+
+- [[Ingest Guidelines: Overview]]
+- [[Start a Transfer]]
+- [[Decision Points]]
+- [[Update AIS]]
+- [[Archivematica Errors]]
+
+</details>
+
+<details>
   <summary><b>Processing Configurations</b></summary>
 
 - [[Overview|Processing Configurations: Overview]]
