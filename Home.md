@@ -1,5 +1,5 @@
-SFU Archives uses [Archivematica](https://www.archivematica.org/en/) at its main platform for digital preservation. This site provides system documentation and guidelines for use. It is a work in progress; many of the sections listed below are place-holders for text to be added as it is prepared.
-- [[Recent Changes and Additions|https://github.com/SFU-Archives/archivematica-manual/blob/main/recent-changes-additions.md]]
+### SFU Archives Archivematica Manual
+- [[Recent Changes and Additions]]
 
 ### Archivematica Environment
 - Architecture
