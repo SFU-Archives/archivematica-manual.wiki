@@ -2,7 +2,7 @@ Archivematica Manual
 
 # SFU Archives Archivematica Manual
 SFU Archives uses [Archivematica](https://www.archivematica.org/en/) at its main platform for digital preservation. This site provides system documentation and guidelines for use. It is a work in progress; many of the sections listed below are place-holders for text to be added as it is prepared.
-- [[Recent changes and additions]]
+- [[Recent Changes and Additions|https://github.com/SFU-Archives/archivematica-manual/blob/main/recent-changes-additions.md]]
 
 ### Archivematica Environment
 - Architecture
@@ -25,9 +25,9 @@ SFU Archives uses [Archivematica](https://www.archivematica.org/en/) at its main
 ### Ingest Guidelines
 - [[Ingest Guidelines: Overview]]
 - [[Start a Transfer]]
-- [[Decision Points]]
-- [[[Update AIS Database]]
-- [[Errors]]
+- [[Select Decision Points|Decision Points]]
+- [[Update AIS Database|Update AIS]]
+- [[Handle Archivematica Errors|Archivematica Errors]]
 
 ### Processing Configurations
 - [[Processing Configurations: Overview]]
@@ -51,4 +51,6 @@ SFU Archives uses [Archivematica](https://www.archivematica.org/en/) at its main
 ### Backup and Recovery
 - Backup
 
-Last updated: Jul 23, 2023
+```
+Last updated: Nov 27, 2023
+```
