@@ -9,7 +9,7 @@ In the Archivematica Dashboard, errors are flagged as highlighted (red) microser
 
 In the AIS, use the **Errors** tab in the [AIP](https://github.com/SFU-Archives/ais-database/wiki/AIP) record to document errors, especially non-fatal ones.
 - Describe the error, e.g. giving the name of the Archivematica microservice and the problem.
-- You can copy the Archivematica error message into if feasible.
+- You can copy the Archivematica error message into the `error_descripton` field if feasible.
 - Enter / select the file extensions involved in the error.
 
 From the AIS, you can output an *Error report* as a pdf for the **Collection file** (optional).
