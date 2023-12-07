@@ -6,18 +6,11 @@ In the Archivematica Dashboard, errors are flagged as highlighted (red) microser
 - Error reports can also be accessed from the Archivematica **Administration > Failures** tab.
 - In most cases, Archivematica will also send an error report email to selected users (controlled by a setting on their user profile).
 
-In the AIS, use the **AIP Error Report** to document errors, especially non-fatal ones. This data is stored in a separate database table (`AIPErrorReport`) linked to the `AIP` table. It captures the following information:
-- `Date ingested` and `Staff`.
-- `Type of error`.
-- `Description`, `Resolution` and `Archivematica error log output`.
-- `Problematica file formats` (if applicable).
+In the AIS, use the **Errors** tab in the [[AIP]] record to document errors, especially non-fatal ones.
+- Describe the error, e.g. giving the name of the Archivematica microservice and the problem.
+- You can copy the Archivematica error message into if feasible.
+- Enter / select the file extensions involved in the error.
 
-Where feasible, copy the Archivematica error message into the `Archivematica error log output` field.
+From the AIS, you can output an *Error report* as a pdf for the **Collection file** (optional).
 
-From the AIS, print / save as pdf error reports and file on the fonds **Collection file**.
-
-[[View example report|https://github.com/SFU-Archives/archivematica-manual/blob/main/images/aip-error-report.png]].
-
-```
-Last updated: Jul 24, 2023
-```
+`Last updated: Dec 7, 2023`
